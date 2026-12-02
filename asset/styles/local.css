@@ -10,10 +10,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------about---------------- */
-    /* ---------------portfolio---------------- */
-    /* ---------------services---------------- */
-    /* ---------------contact---------------- */
   }
   #content #home > header {
     min-height: 300px;
@@ -41,6 +37,9 @@
   #content #home > footer > p,
   #content #home > footer a {
     font-size: 10px;
+  }
+  #content {
+    /* ---------------about---------------- */
   }
   #content #about > header {
     padding: 24px 24px 60px 24px;
@@ -96,6 +95,9 @@
   #content #about > footer a {
     font-size: 10px;
   }
+  #content {
+    /* ---------------portfolio---------------- */
+  }
   #content #portfolio > header {
     padding: 24px 24px 32px 24px;
   }
@@ -118,6 +120,9 @@
   #content #portfolio > footer > p,
   #content #portfolio > footer a {
     font-size: 10px;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services > header {
     padding: 24px 24px 60px 24px;
@@ -197,6 +202,9 @@
   #content #services > footer a {
     font-size: 10px;
   }
+  #content {
+    /* ---------------contact---------------- */
+  }
   #content #contact > header {
     padding: 24px 24px 60px 24px;
   }
@@ -274,10 +282,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------about---------------- */
-    /* ---------------portfolio---------------- */
-    /* ---------------services---------------- */
-    /* ---------------contact---------------- */
   }
   #content #home > header {
     min-height: 300px;
@@ -305,6 +309,9 @@
   #content #home > footer > p,
   #content #home > footer a {
     font-size: 10px;
+  }
+  #content {
+    /* ---------------about---------------- */
   }
   #content #about > header {
     padding: 24px 24px 60px 24px;
@@ -360,6 +367,9 @@
   #content #about > footer a {
     font-size: 10px;
   }
+  #content {
+    /* ---------------portfolio---------------- */
+  }
   #content #portfolio > header {
     padding: 24px 24px 32px 24px;
   }
@@ -382,6 +392,9 @@
   #content #portfolio > footer > p,
   #content #portfolio > footer a {
     font-size: 10px;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services > header {
     padding: 24px 24px 60px 24px;
@@ -464,6 +477,9 @@
   #content #services > footer a {
     font-size: 10px;
   }
+  #content {
+    /* ---------------contact---------------- */
+  }
   #content #contact > header {
     padding: 24px 24px 60px 24px;
   }
@@ -541,7 +557,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------about---------------- */
   }
   #content #home > header {
     min-height: 300px;
@@ -569,6 +584,9 @@
   #content #home > footer > p,
   #content #home > footer a {
     font-size: 12px;
+  }
+  #content {
+    /* ---------------about---------------- */
   }
   #content #about > header {
     padding: 24px 24px 60px 24px;
@@ -633,7 +651,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------services---------------- */
   }
   #content #home > header {
     min-height: 300px;
@@ -657,6 +674,9 @@
   }
   #content #home > footer {
     padding-inline: 20px;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services > header {
     padding: 24px 24px 60px 24px;
@@ -751,10 +771,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------about---------------- */
-    /* ---------------portfolio---------------- */
-    /* ---------------services---------------- */
-    /* ---------------contact---------------- */
   }
   #content #home > header {
     min-height: 350px;
@@ -781,6 +797,9 @@
   }
   #content #home > footer {
     padding-inline: 50px;
+  }
+  #content {
+    /* ---------------about---------------- */
   }
   #content #about > header {
     padding: 55px 48px 30px 48px;
@@ -839,8 +858,14 @@
   #content #about > footer a {
     font-size: 14px;
   }
+  #content {
+    /* ---------------portfolio---------------- */
+  }
   #content #portfolio > header > div > P {
     width: 30%;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services > header {
     padding: 55px 48px 30px 48px;
@@ -929,6 +954,9 @@
   #content #services > footer a {
     font-size: 12px;
   }
+  #content {
+    /* ---------------contact---------------- */
+  }
   #content #contact > header {
     padding: 55px 48px 30px 48px;
   }
@@ -1009,10 +1037,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------about---------------- */
-    /* ---------------portfolio---------------- */
-    /* ---------------services---------------- */
-    /* ---------------contact---------------- */
   }
   #content #home > header {
     min-height: 350px;
@@ -1040,8 +1064,14 @@
   #content #home > footer {
     padding-inline: 50px;
   }
+  #content {
+    /* ---------------about---------------- */
+  }
   #content #about #about-content > div:nth-of-type(3) > div > figure {
     width: 200px;
+  }
+  #content {
+    /* ---------------portfolio---------------- */
   }
   #content #portfolio > header {
     padding: 55px 48px 30px 48px;
@@ -1059,6 +1089,9 @@
   #content #portfolio > footer > p,
   #content #portfolio > footer a {
     font-size: 12px;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services #services-content > section:nth-of-type(1) {
     padding: 40px 48px 28px 48px;
@@ -1081,6 +1114,9 @@
   #content #services > footer {
     padding-inline: 48px;
   }
+  #content {
+    /* ---------------contact---------------- */
+  }
   #content #contact #contact-content {
     padding: 40px 48px 48px 48px;
   }
@@ -1102,8 +1138,6 @@
   /* -------------------------------content--------------------------- */
   #content {
     /* ---------------home---------------- */
-    /* ---------------portfolio---------------- */
-    /* ---------------services---------------- */
   }
   #content #home > header {
     min-height: 350px;
@@ -1131,9 +1165,15 @@
   #content #home > footer {
     padding-inline: 50px;
   }
+  #content {
+    /* ---------------portfolio---------------- */
+  }
   #content #portfolio #portfolio-content > div {
     width: 320px;
     height: 435px;
+  }
+  #content {
+    /* ---------------services---------------- */
   }
   #content #services #services-content > section:nth-of-type(1) > div {
     width: 49%;
@@ -1145,8 +1185,7 @@
     z-index: 99 !important;
     width: 100%;
     height: 100%;
-    -webkit-backdrop-filter: blur(50px);
-            backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
     background-color: rgba(0, 0, 0, 0.35) !important;
     bottom: 0;
     left: 100%;
